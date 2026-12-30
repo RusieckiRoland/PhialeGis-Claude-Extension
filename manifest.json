@@ -1,0 +1,326 @@
+{
+  "manifest_version": "0.3",
+  "name": "phialegis",
+  "display_name": "PhialeGis",
+  "version": "0.1.0",
+  "description": "Inspect, query and edit the active PhialeGis GIS/CAD project through local MCP.",
+  "long_description": "Work with layers, attributes, selections, geometry, CAD dimensions and spatial analysis in the open PhialeGis desktop application. Requires a compatible PhialeGis Preview 49 or newer build with local MCP enabled. Windows x64 release candidate. Every operation uses the same application permission settings and confirmation dialogs as other MCP clients.",
+  "author": {
+    "name": "PhialeTech",
+    "url": "https://github.com/RusieckiRoland"
+  },
+  "homepage": "https://phialetech.com",
+  "documentation": "https://phialetech.com/en/docs/gis/",
+  "support": "https://phialetech.com/en/contact/",
+  "icon": "icon.png",
+  "server": {
+    "type": "binary",
+    "entry_point": "server/Phiale.Gis.Mcp.Bridge.exe",
+    "mcp_config": {
+      "command": "${__dirname}/server/Phiale.Gis.Mcp.Bridge.exe",
+      "args": []
+    }
+  },
+  "tools_generated": true,
+  "keywords": [
+    "GIS",
+    "CAD",
+    "spatial analysis",
+    "desktop"
+  ],
+  "license": "LicenseRef-PhialeGis",
+  "privacy_policies": [
+    "https://phialetech.com/en/mcp/privacy/"
+  ],
+  "compatibility": {
+    "platforms": [
+      "win32"
+    ]
+  },
+  "screenshots": [
+    "review-assets/shared-geometry.png",
+    "review-assets/shared-permission.png"
+  ],
+  "tools": [
+    {
+      "name": "gis_dsl_execute",
+      "description": "Execute one complete Phiale.Gis DSL command in the connected map. Select queries return results; use Pick to change the selection."
+    },
+    {
+      "name": "gis_dsl_input",
+      "description": "Submit one answer to the active editor prompt. An empty answer presses Enter."
+    },
+    {
+      "name": "gis_dsl_complete",
+      "description": "List valid editor completions at the end of the given prefix. Use an empty prefix to list top-level commands."
+    },
+    {
+      "name": "gis_dsl_cancel",
+      "description": "Cancel the active Phiale.Gis editor action."
+    },
+    {
+      "name": "gis_cmd_add",
+      "description": "Run the Phiale.Gis command Add. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_application",
+      "description": "Run the Phiale.Gis command Application. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_begin",
+      "description": "Run the Phiale.Gis command Begin. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_blink",
+      "description": "Run the Phiale.Gis command Blink. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_commit",
+      "description": "Run the Phiale.Gis command Commit. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_copy",
+      "description": "Run the Phiale.Gis command Copy. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_create",
+      "description": "Run the Phiale.Gis command Create. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_dbinfo",
+      "description": "Run the Phiale.Gis command DBInfo. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_define",
+      "description": "Run the Phiale.Gis command Define. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_delete",
+      "description": "Run the Phiale.Gis command Delete. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_discard",
+      "description": "Run the Phiale.Gis command Discard. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_drawbox",
+      "description": "Run the Phiale.Gis command DrawBox. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_edit",
+      "description": "Run the Phiale.Gis command Edit. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_import",
+      "description": "Run the Phiale.Gis command Import. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_move",
+      "description": "Run the Phiale.Gis command Move. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_open",
+      "description": "Run the Phiale.Gis command Open. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_ortho",
+      "description": "Run the Phiale.Gis command Ortho. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_osnap",
+      "description": "Run the Phiale.Gis command Osnap. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_pick",
+      "description": "Run the Phiale.Gis command Pick. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_print",
+      "description": "Run the Phiale.Gis command Print. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_redo",
+      "description": "Run the Phiale.Gis command Redo. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_remove",
+      "description": "Run the Phiale.Gis command Remove. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_reset",
+      "description": "Run the Phiale.Gis command Reset. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_save",
+      "description": "Run the Phiale.Gis command Save. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_select",
+      "description": "Run the Phiale.Gis command Select. Supply only the DSL arguments after this prefix. Select From Window queries the rectangle; reverse the X direction to include intersecting features. Use Pick to change selection."
+    },
+    {
+      "name": "gis_cmd_selection",
+      "description": "Run the Phiale.Gis command Selection. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_set",
+      "description": "Run the Phiale.Gis command Set. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_show",
+      "description": "Run the Phiale.Gis command Show. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_snap",
+      "description": "Run the Phiale.Gis command Snap. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_start",
+      "description": "Run the Phiale.Gis command Start. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_toolbar",
+      "description": "Run the Phiale.Gis command Toolbar. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_undo",
+      "description": "Run the Phiale.Gis command Undo. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_zoom",
+      "description": "Run the Phiale.Gis command Zoom. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_zoomin",
+      "description": "Run the Phiale.Gis command ZoomIn. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_zoomout",
+      "description": "Run the Phiale.Gis command ZoomOut. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_add_cad_arc",
+      "description": "Run the Phiale.Gis command Add CAD Arc. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_add_cad_circle",
+      "description": "Run the Phiale.Gis command Add CAD Circle. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_add_cad_dim",
+      "description": "Run the Phiale.Gis command Add CAD DIM. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_add_cad_ellipse",
+      "description": "Run the Phiale.Gis command Add CAD Ellipse. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_add_cad_line",
+      "description": "Run the Phiale.Gis command Add CAD Line. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_add_cad_mtext",
+      "description": "Run the Phiale.Gis command Add CAD MTEXT. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_add_cad_polygon",
+      "description": "Run the Phiale.Gis command Add CAD Polygon. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_add_cad_polyline",
+      "description": "Run the Phiale.Gis command Add CAD Polyline. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_add_cad_rectangle",
+      "description": "Run the Phiale.Gis command Add CAD Rectangle. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_add_cad_spline",
+      "description": "Run the Phiale.Gis command Add CAD Spline. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_edit_cad_copy",
+      "description": "Run the Phiale.Gis command Edit CAD Copy. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_edit_cad_erase",
+      "description": "Run the Phiale.Gis command Edit CAD Erase. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_edit_cad_extend",
+      "description": "Run the Phiale.Gis command Edit CAD Extend. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_edit_cad_grip",
+      "description": "Run the Phiale.Gis command Edit CAD Grip. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_edit_cad_mirror",
+      "description": "Run the Phiale.Gis command Edit CAD Mirror. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_edit_cad_move",
+      "description": "Run the Phiale.Gis command Edit CAD Move. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_edit_cad_offset",
+      "description": "Run the Phiale.Gis command Edit CAD Offset. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_edit_cad_rotate",
+      "description": "Run the Phiale.Gis command Edit CAD Rotate. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_cmd_edit_cad_trim",
+      "description": "Run the Phiale.Gis command Edit CAD Trim. Supply only the DSL arguments after this prefix."
+    },
+    {
+      "name": "gis_get_project",
+      "description": "Read the active project status, CRS and coordinate units. Layer IDs are valid until the project closes or is reopened."
+    },
+    {
+      "name": "gis_list_layers",
+      "description": "List layer IDs, names, types and coordinate systems in the active project. Layer IDs are session-scoped; refresh them after reopening a project."
+    },
+    {
+      "name": "gis_get_selection",
+      "description": "List layer IDs and feature IDs in the current selection. Layer IDs are session-scoped; refresh after reopening a project."
+    },
+    {
+      "name": "gis_draw_rectangle",
+      "description": "Draw a 2D rectangle in the specified layer. Coordinates and dimensions are in map units. Check the project CRS first."
+    },
+    {
+      "name": "gis_draw_point",
+      "description": "Draw a 2D point in the specified layer. Read the layer fields before supplying attributes."
+    },
+    {
+      "name": "gis_draw_polygon",
+      "description": "Draw a closed 2D polygon in the specified layer. Read the layer fields before supplying attributes."
+    },
+    {
+      "name": "gis_draw_linestring",
+      "description": "Draw a 2D LineString in the specified layer. Read the layer fields before supplying attributes."
+    },
+    {
+      "name": "gis_read_layer_fields",
+      "description": "Read the field names, types, and required flags for the Phiale.Gis demo Sketch layer."
+    },
+    {
+      "name": "gis_read_building_site",
+      "description": "Read the parcel boundary, CRS and distance unit before planning a building. Omit both arguments to read the single feature selected on the map."
+    },
+    {
+      "name": "gis_check_floor_plan",
+      "description": "Check the geometry of each proposed floor before drawing it. Measures total gross floor area, parcel clearance, room containment and room overlap. Use the same CRS as the parcel."
+    },
+    {
+      "name": "gis_find_optimal_zoom",
+      "description": "Adaptively sample one WMS layer over a polygon in EPSG:3857. Returns local tile resolutions and stop reasons. A common resolution is returned only when the analysis confirms one for the entire area. Pass the analysis ID and a tile ID to gis_get_analysis_tile to retrieve the georeferenced PNG."
+    },
+    {
+      "name": "gis_get_analysis_tile",
+      "description": "Return the tile PNG and its georeferencing. PixelToMap is [a,b,c,d,e,f] for X=a*column+b*row+c and Y=d*column+e*row+f. Add 0.5 to pixel indices for centres."
+    }
+  ]
+}
